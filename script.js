@@ -2,7 +2,7 @@
   'use strict';
   const $ = sel => document.querySelector(sel);
   const all = sel => document.querySelectorAll(sel);
-  const config = window.REWHEN || {};
+  const config = window.AGOCUE || {};
   const icon = (id, css='') => '<svg class="'+css+'" aria-hidden="true"><use href="#'+id+'"/></svg>';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   if (config.supportEmail) all('[data-support]').forEach(a => {
@@ -15,7 +15,7 @@
     all('[data-store]').forEach(a => {
       a.href = config.appStoreURL;
       a.classList.add('live');
-      a.innerHTML = a.classList.contains('get') ? 'Get Rewhen ' + icon('arrow','up') :
+      a.innerHTML = a.classList.contains('get') ? 'Get AgoCue ' + icon('arrow','up') :
         icon('apple') + '<span><small>Download on the</small>App Store</span>';
     });
   }
@@ -70,12 +70,12 @@
     ipad:['Now','Log activity','New tracker','Starter packs','Timeline','Insights','Settings','Home Screen widgets'],
     watch:['Active timers','Trackers','Laundry countdown','Smart Stack']
   };
-  const shared = ['Rewhen','Quick log','Timeline','Home Screen','Starter packs','Custom trackers','Insights','Live timers'];
+  const shared = ['AgoCue','Quick log','Timeline','Home Screen','Starter packs','Custom trackers','Insights','Live timers'];
   const posters = {
-    iphone:[...shared,'Widgets','Privacy','Cover'],
+    iphone:[...shared,'Widgets','Privacy','Smart Scan','Cover'],
     duo:[...shared,'Reminders','Privacy','Export','Cover'],
     ipad:[...shared,'Reminders','Privacy','History','Cover'],
-    watch:['Rewhen','Trackers','Timers','Laundry','Smart Stack','Cover']
+    watch:['AgoCue','Trackers','Timers','Laundry','Smart Stack','Cover']
   };
   const gallery = $('#gallery'), collection = $('#collection'), back=$('#back'), forward=$('#forward');
   let device = 'iphone';
